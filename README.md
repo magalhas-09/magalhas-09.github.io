@@ -9,11 +9,13 @@ Página única (landing page) em HTML, CSS e JavaScript, sem etapa de build: tem
 ```text
 portfolio-hemerson/
 ├── index.html   # página completa: HTML + CSS (<style>) + JS (<script>)
+├── favicon.svg   # ícone da aba
+├── og-image.png  # imagem da prévia ao compartilhar o link
 ├── README.md
 └── .gitignore
 ```
 
-As fontes são carregadas do Google Fonts (Inter, JetBrains Mono e Instrument Serif). Não há dependências de npm nem arquivos de imagem.
+As fontes são carregadas do Google Fonts (Inter, JetBrains Mono e Instrument Serif). Não há dependências de npm.
 
 ## Como rodar localmente
 
